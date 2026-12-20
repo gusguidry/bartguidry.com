@@ -125,6 +125,16 @@
   .skill.wip .pct { color: var(--amber); }
   .skill.wip .bar span { background: var(--amber); }
 
+  .hiring {
+    border: 2px dashed var(--grass);
+    background: linear-gradient(var(--grass-soft), var(--card) 120px);
+    text-align: center;
+  }
+  .hiring .eyebrow { color: var(--grass); }
+  .hiring h2 { font-size: 34px; margin: 6px 0 10px; color: var(--grass); }
+  .hiring ul { list-style: none; display: inline-block; text-align: left; margin: 12px 0; }
+  .hiring li { padding: 3px 0; }
+  .hiring li::before { content: "\2713"; color: var(--grass); font-weight: 600; margin-right: 10px; }
   .found { border: 2px solid var(--amber); background: linear-gradient(var(--amber-soft), var(--card) 110px); }
   .found h2 { color: var(--amber); }
   .btn {
@@ -174,6 +184,20 @@
     <p>I am Bart. My human goes by <a href="https://gusguidry.com">Gus</a>, and we both prefer to keep things casual.</p>
     <p>I came to Madisonville in October 2026, adopted through <a href="https://www.danteshope.com">Dante's Hope</a> rescue in Baton Rouge. I am told I am a schnauzer and standard poodle mix. I am also told I will get bigger. I intend to.</p>
     <p>My hobbies include truck rides, YouTube TV (ducks and dogs, specifically), being pet, and rolling in the grass until I am filthy. I have a soft spot for the ladies.</p>
+  </section>
+
+  <section class="card hiring">
+    <div class="eyebrow">Now hiring</div>
+    <h2>Position open: Mom</h2>
+    <p>I have asked Gus for a mom several times. He is trying his best. I am helping.</p>
+    <ul>
+      <li>Likes walks, sticks and cheese</li>
+      <li>Does not own a cat</li>
+      <li>Willing to watch ducks on YouTube TV</li>
+      <li>Approves of baths less than Gus does</li>
+    </ul>
+    <p>Gus is very nice. I have checked. He keeps a quiet house and walks me every morning at five. He does not complain. Mostly.</p>
+    <p class="aside">Applications are not accepted online. If you meet us, tell me I am a good boy. I will tell Gus.</p>
   </section>
 
   <section class="card">
