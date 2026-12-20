@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Uses · Bart Guidry</title>
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="manifest" href="site.webmanifest">
+<meta name="description" content="The gear, office and snacks Bart uses.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://bartguidry.com/uses">
+<meta property="og:title" content="Uses · Bart Guidry">
+<meta property="og:description" content="The gear, office and snacks Bart uses.">
+<meta property="og:image" content="https://bartguidry.com/bart.jpg">
+<meta property="og:image:width" content="800">
+<meta property="og:image:height" content="800">
+<meta property="og:image:alt" content="Bart, a black and white scruffy puppy with amber eyes">
+<meta name="twitter:card" content="summary">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,800;1,9..144,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --paper: #f6f1e7;
+    --card: #fffdf8;
+    --ink: #1c1a17;
+    --muted: #6b645a;
+    --line: #e3dccd;
+    --amber: #c07a1f;
+    --amber-soft: #f3e2c4;
+    --grass: #4f6b3a;
+    --grass-soft: #e2ead6;
+    --nope: #9a3b2e;
+    --nope-soft: #f2dcd6;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --paper: #171512;
+      --card: #211e1a;
+      --ink: #f1ebe0;
+      --muted: #a89f92;
+      --line: #36312a;
+      --amber: #e3a14a;
+      --amber-soft: #3a2c19;
+      --grass: #9dbb84;
+      --grass-soft: #26301f;
+      --nope: #e08b7c;
+      --nope-soft: #3a221d;
+    }
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    background: var(--paper);
+    color: var(--ink);
+    font-family: "Inter", system-ui, sans-serif;
+    font-size: 17px;
+    line-height: 1.6;
+  }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 48px 16px 64px; }
+
+  header { text-align: center; margin-bottom: 40px; }
+  .portrait {
+    width: 200px; height: 200px; margin: 0 auto 24px;
+    border-radius: 50%; overflow: hidden;
+    border: 4px solid var(--card);
+    box-shadow: 0 0 0 2px var(--amber), 0 12px 32px rgba(0,0,0,.15);
+    background: var(--amber-soft);
+    display: grid; place-items: center;
+  }
+  .portrait img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .portrait .mono {
+    font-family: "Fraunces", serif; font-weight: 800; font-size: 88px;
+    color: var(--amber); display: none;
+  }
+  .portrait.noimg .mono { display: block; }
+  .eyebrow {
+    font-size: 13px; letter-spacing: .14em; text-transform: uppercase;
+    color: var(--amber); font-weight: 600;
+  }
+  h1 {
+    font-family: "Fraunces", serif; font-weight: 800;
+    font-size: clamp(44px, 10vw, 72px); line-height: 1; margin: 8px 0 12px;
+  }
+  .tagline { font-family: "Fraunces", serif; font-style: italic; font-size: 20px; color: var(--muted); }
+
+  .card {
+    background: var(--card); border: 1px solid var(--line);
+    border-radius: 18px; padding: 28px 24px; margin-bottom: 20px;
+  }
+  h2 {
+    font-family: "Fraunces", serif; font-weight: 600; font-size: 26px;
+    margin-bottom: 14px;
+  }
+  p + p { margin-top: 12px; }
+
+  .stats { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px 20px; }
+  .stat .k { font-size: 12px; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); font-weight: 600; }
+  .stat .v { font-family: "Fraunces", serif; font-size: 20px; font-weight: 600; line-height: 1.3; }
+
+  .twocol { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin-bottom: 20px; }
+  .twocol .card { margin-bottom: 0; }
+  ul.list { list-style: none; }
+  ul.list li { padding: 9px 0; border-bottom: 1px dashed var(--line); }
+  ul.list li:last-child { border-bottom: none; }
+  .likes h2 { color: var(--grass); }
+  .likes { background: linear-gradient(var(--grass-soft), var(--card) 90px); }
+  .dislikes h2 { color: var(--nope); }
+  .dislikes { background: linear-gradient(var(--nope-soft), var(--card) 90px); }
+  .aside { color: var(--muted); font-size: 15px; font-style: italic; }
+
+  table { width: 100%; border-collapse: collapse; }
+  th, td { text-align: left; padding: 10px 6px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  th { font-size: 12px; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); font-weight: 600; }
+  td.d { white-space: nowrap; }
+  td.w { font-family: "Fraunces", serif; font-weight: 600; white-space: nowrap; }
+
+  .skill + .skill { margin-top: 18px; }
+  .skill .top { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; }
+  .skill .name { font-family: "Fraunces", serif; font-weight: 600; font-size: 19px; }
+  .skill .pct { font-size: 13px; font-weight: 600; color: var(--grass); white-space: nowrap; }
+  .bar { height: 10px; border-radius: 999px; background: var(--line); margin: 6px 0 8px; overflow: hidden; }
+  .bar span { display: block; height: 100%; border-radius: 999px; background: var(--grass); }
+  .skill.wip .pct { color: var(--amber); }
+  .skill.wip .bar span { background: var(--amber); }
+
+  .found { border: 2px solid var(--amber); background: linear-gradient(var(--amber-soft), var(--card) 110px); }
+  .found h2 { color: var(--amber); }
+  .btn {
+    display: inline-block; margin: 16px 0 12px; padding: 12px 24px;
+    background: var(--amber); color: #fff; border-radius: 999px;
+    font-weight: 600; text-decoration: none;
+  }
+
+  p a, footer a { color: var(--amber); text-decoration-thickness: 1px; text-underline-offset: 3px; }
+  p a:hover, footer a:hover { text-decoration-thickness: 2px; }
+
+  footer { text-align: center; margin-top: 40px; color: var(--muted); font-size: 14px; }
+  footer .paw { font-size: 22px; display: block; margin-bottom: 6px; }
+
+  @media (max-width: 560px) {
+    .wrap { padding-top: 32px; }
+    .twocol { grid-template-columns: 1fr; }
+    .card { padding: 22px 18px; }
+    .portrait { width: 168px; height: 168px; }
+  }
+  .back { display: inline-block; margin-bottom: 24px; font-size: 14px; font-weight: 600; color: var(--amber); text-decoration: none; }
+  .back:hover { text-decoration: underline; }
+  ul.list li b { font-weight: 600; }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <a class="back" href="/">&larr; Back to Bart</a>
+
+  <header>
+    <div class="eyebrow">bartguidry.com/uses</div>
+    <h1>Uses</h1>
+    <p class="tagline">The gear, the office and the snacks. People kept asking. Nobody asked.</p>
+  </header>
+
+  <section class="card">
+    <h2>Work clothes</h2>
+    <ul class="list">
+        <li><b>Backwoods Dog biothane collar, harness and leash.</b> Blaze orange, reflective. Job-site ready. The front clip on the harness ended my pulling career on day one.</li>
+    </ul>
+  </section>
+  <section class="card">
+    <h2>Office</h2>
+    <ul class="list">
+        <li><b>36" wire crate.</b> Free. Dented. Mine.</li>
+        <li><b>Costco throw blanket,</b> used as the roof. It was a membership reward. So was I, basically.</li>
+        <li><b>Location:</b> by the kitchen table. Premium real estate.</li>
+    </ul>
+  </section>
+  <section class="card">
+    <h2>Food and snacks</h2>
+    <ul class="list">
+        <li><b>Kirkland Puppy kibble,</b> served by hand. Bowls are for dogs who eat alone.</li>
+        <li><b>Frozen pumpkin Kongs.</b> I tried to take the spoon.</li>
+        <li><b>Carrots.</b> Crunchy, orange, free of charge to me.</li>
+        <li><b>Blueberries.</b> One at a time. I have been told not to inhale them.</li>
+        <li><b>Cheese.</b> Crate rent only. Tiny pieces. I am negotiating.</li>
+    </ul>
+  </section>
+  <section class="card">
+    <h2>Entertainment</h2>
+    <ul class="list">
+        <li><b>Sticks.</b> Provided free by nature. Better than every toy Gus has bought. I will not be taking questions.</li>
+        <li><b>Kong.</b> Used with the couch-drop method: climb couch, drop Kong, collect what falls out. Patent pending.</li>
+        <li><b>Gus.</b> Watched from the living room every morning while he does chores. Best show in the house.</li>
+    </ul>
+  </section>
+
+  <footer>
+    <span class="paw">🐾</span>
+    Written by Bart. Typed by my human, <a href="https://gusguidry.com">Gus</a>, because I do not have thumbs.
+  </footer>
+
+</div>
+</body>
+</html>
